@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\test-github\\test-leetcode\\\u591A\u6570\u5143\u7D20\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5ADC166B-4469-43F6-A952-68F11C070E75}|\u591A\u6570\u5143\u7D20\\\u591A\u6570\u5143\u7D20.vcxproj|D:\\test-github\\test-leetcode\\\u591A\u6570\u5143\u7D20\\\u591A\u6570\u5143\u7D20\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5ADC166B-4469-43F6-A952-68F11C070E75}|\u591A\u6570\u5143\u7D20\\\u591A\u6570\u5143\u7D20.vcxproj|solutionrelative:\u591A\u6570\u5143\u7D20\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 224,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.cpp",
+              "DocumentMoniker": "D:\\test-github\\test-leetcode\\\u591A\u6570\u5143\u7D20\\\u591A\u6570\u5143\u7D20\\test.cpp",
+              "RelativeDocumentMoniker": "\u591A\u6570\u5143\u7D20\\test.cpp",
+              "ToolTip": "D:\\test-github\\test-leetcode\\\u591A\u6570\u5143\u7D20\\\u591A\u6570\u5143\u7D20\\test.cpp",
+              "RelativeToolTip": "\u591A\u6570\u5143\u7D20\\test.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-09-05T01:32:05.966Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
